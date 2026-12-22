@@ -1,12 +1,12 @@
 # Zenith Shell Runner
 
-A web-based 3D endless runner built with **Three.js + TypeScript + Vite**, inspired by Subway Surfers with a turtle-ninja twist.
+A web-based 3D endless runner built with **Three.js + TypeScript + Vite**, inspired by Subway Surfers with a turtle twist.
 
 Developed by **Figuelia Ya'Sin** under **Zenith & Co**.
 
 ## Features
 - **3-Lane Subway Surfers Core:** Smooth lane switching, jumping with coyote time & input buffering, rolling/sliding, airborne fast-drop, moving express trains, and climbable ramps onto train roofs.
-- **4 Playable Turtle Ninjas** (distinct masks, back-mounted weapons & passive perks):
+- **4 Playable Turtles** (distinct masks, back-mounted weapons & passive perks):
   - **Kaito** (Blue, Twin Blades) — `+25% Ooze Charge`
   - **Raze** (Red, Twin Sai) — `Quick Recovery` after stumbles & faster rolls
   - **Sage** (Purple, Bo Staff) — `+16% High Jump` & longer hang-time

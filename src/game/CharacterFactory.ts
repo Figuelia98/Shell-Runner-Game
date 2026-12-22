@@ -241,7 +241,7 @@ export function createTurtleRig(config: TurtleConfig, textures: TexturePack): Tu
   tailRight.position.set(0.07, 0.04, 0.4);
   head.add(tailRight);
 
-  // Determined white ninja eyes on front of mask (-Z side)
+  // Determined white eyes on front of mask (-Z side)
   const eyeMat = new THREE.MeshBasicMaterial({ color: 0xffffff });
   const eyeL = new THREE.Mesh(new THREE.BoxGeometry(0.14, 0.075, 0.04), eyeMat);
   eyeL.position.set(-0.14, 0.05, -0.36);
@@ -453,7 +453,7 @@ export function createTurtleRig(config: TurtleConfig, textures: TexturePack): Tu
       head.rotation.y = 0;
 
       if (state.rolling) {
-        // Ninja shell-tuck roll!
+        // Turtle shell-tuck roll!
         bodyPivot.position.y = 0.62;
         bodyPivot.rotation.x -= dt * 16.5;
         bodyPivot.rotation.z = state.tilt * 0.4;
@@ -469,7 +469,7 @@ export function createTurtleRig(config: TurtleConfig, textures: TexturePack): Tu
       bodyPivot.rotation.z = state.tilt;
 
       if (state.jetpackActive) {
-        // Flying Superman/Ninja pose
+        // Flying Superman/Turtle pose
         bodyPivot.position.y = 1.05 + Math.sin(time * 6) * 0.08;
         bodyPivot.rotation.x = -0.55;
         leftArm.rotation.x = -2.4;
@@ -480,7 +480,7 @@ export function createTurtleRig(config: TurtleConfig, textures: TexturePack): Tu
       }
 
       if (!state.grounded) {
-        // Mid-air ninja leap pose
+        // Mid-air turtle leap pose
         bodyPivot.position.y = 1.05;
         bodyPivot.rotation.x = THREE.MathUtils.clamp(-state.vy * 0.025, -0.35, 0.25);
         leftArm.rotation.x = -1.35;

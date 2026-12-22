@@ -132,7 +132,7 @@ export class UIController {
           </div>
           <div class="map-dots" id="map-dots">${dots}</div>
 
-          <div class="selector-label">CHOOSE YOUR TURTLE NINJA</div>
+          <div class="selector-label">CHOOSE YOUR TURTLE</div>
           <div class="turtle-grid" id="menu-turtle-grid">${turtleCards}</div>
 
           <div class="selected-desc" id="menu-selected-desc"></div>
