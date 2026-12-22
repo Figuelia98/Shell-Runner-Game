@@ -36,3 +36,9 @@ Build for production:
 ```bash
 npm run build
 ```
+
+## Install as a PWA
+
+The production build includes a web app manifest, install icons, and a service worker that caches the app shell and same-origin assets for offline use. Serve the built `dist/` folder over HTTPS (or localhost); service workers are disabled during Vite development.
+
+To validate or package the app, enter its HTTPS URL at [PWABuilder](https://www.pwabuilder.com/). Ensure the deployment serves `manifest.webmanifest` and `sw.js` from the app's base path.
