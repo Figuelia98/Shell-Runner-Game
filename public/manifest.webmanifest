@@ -1,7 +1,7 @@
 {
   "id": "./",
-  "name": "Shell Runners 3D — Sewer Surfers",
-  "short_name": "Shell Runners",
+  "name": "Zenith Shell Runner",
+  "short_name": "Zenith Runner",
   "description": "A 3D turtle-ninja endless runner. Dodge, jump, roll, and collect pizza across the city.",
   "start_url": "./",
   "scope": "./",

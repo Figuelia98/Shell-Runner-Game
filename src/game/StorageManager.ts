@@ -1,6 +1,6 @@
 import type { LeaderboardEntry, MapId, Quality, SaveData, TurtleId } from './types';
 
-const STORAGE_KEY = 'shell-runners-3d-save-v1';
+const STORAGE_KEY = 'zenith-shell-runner-save-v1';
 const MAP_IDS: MapId[] = ['rail', 'bridge', 'docks', 'times', 'park', 'site'];
 const TURTLE_IDS: TurtleId[] = ['kaito', 'raze', 'sage', 'miko'];
 

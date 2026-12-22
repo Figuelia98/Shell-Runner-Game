@@ -1,4 +1,4 @@
-const CACHE_PREFIX = 'shell-runners-';
+const CACHE_PREFIX = 'zenith-shell-runner-';
 const CACHE_NAME = `${CACHE_PREFIX}v1`;
 const appScope = self.registration.scope;
 const appShell = [

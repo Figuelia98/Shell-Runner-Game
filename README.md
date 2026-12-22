@@ -1,4 +1,4 @@
-# Shell Runners 3D
+# Zenith Shell Runner
 
 A web-based 3D endless runner built with **Three.js + TypeScript + Vite**, inspired by Subway Surfers with a turtle-ninja twist.
 
