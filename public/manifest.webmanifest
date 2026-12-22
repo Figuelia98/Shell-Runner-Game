@@ -1,7 +1,7 @@
 {
   "id": "./",
   "name": "Zenith Shell Runner",
-  "short_name": "Zenith Runner",
+  "short_name": "Zenith Shell Runner",
   "description": "A 3D turtle-ninja endless runner. Dodge, jump, roll, and collect pizza across the city.",
   "start_url": "./",
   "scope": "./",
